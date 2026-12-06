@@ -1,5 +1,5 @@
 {
-  "_note": "Conteúdo final, extraído do currículo atualizado (2026). Substitui src/utils/experiences.json.",
+  "_note": "Conteúdo alinhado ao LinkedIn e aos currículos (dez/2026). Métricas confirmadas pela Gabriela.",
   "roles": [
     {
       "id": "twila",
@@ -14,8 +14,8 @@
         "end": null
       },
       "title": {
-        "en": "Front-end Developer · Frontend Tech Lead",
-        "pt": "Desenvolvedora Front-end · Liderança Técnica de Frontend"
+        "en": "Frontend Engineer · Tech Lead",
+        "pt": "Frontend Engineer · Tech Lead"
       },
       "stack": ["react", "next", "typescript", "testing", "ds"],
       "technologies": [
@@ -28,24 +28,33 @@
         "Playwright",
         "Vitest",
         "React Testing Library",
-        "Auth0"
+        "Auth0",
+        "WebSockets",
+        "Datadog",
+        "GitHub Actions",
+        "Terraform",
+        "AWS"
       ],
       "bullets": [
         {
-          "en": "Technically lead the frontend team (React, Next.js, TypeScript): define architecture decisions, conduct PR reviews, and take part in meetings with clients and integrated service providers.",
-          "pt": "Lidero tecnicamente a equipe de frontend (React, Next.js, TypeScript): defino decisões de arquitetura, conduzo revisões de PR e participo de reuniões com clientes e fornecedores de serviços integrados."
+          "en": "Led a frontend team of 3 developers across 10+ Next.js apps (customer portal, dealer area, backoffice and WhatsApp flows) serving thousands of customers, owning architecture, PR reviews and integrations for identity verification, credit-card payments and document upload to AWS S3.",
+          "pt": "Lidero um time de 3 desenvolvedores frontend em mais de 10 apps Next.js (portal do cliente, área do lojista, backoffice e fluxos via WhatsApp) que atendem milhares de clientes, definindo a arquitetura, conduzindo revisões de PR e integrando validação de identidade, pagamento com cartão de crédito e upload de documentos para AWS S3."
         },
         {
-          "en": "Own the implementation of strategic features and critical external integrations with React/Next.js: identity validation, authentication (Auth0), credit card payment processing, and document upload to S3.",
-          "pt": "Principal responsável pela implementação de features estratégicas e integrações externas críticas com React/Next.js: validação de identidade, autenticação (Auth0), pagamento via cartão de crédito e upload de documentos para S3."
+          "en": "Architected a multi-brand design system of 50 React components and 4 themes, plus per-partner white-label theming, fixing inconsistencies in 45% of components and reaching 100% visual consistency across 6 production apps, with 96% test coverage (Style Dictionary, Tailwind CSS, Storybook).",
+          "pt": "Arquitetei um design system multi-marca com 50 componentes React e 4 temas, mais white-label por parceiro, corrigindo inconsistências em 45% dos componentes e levando a padronização visual a 100% em 6 apps em produção, com 96% de cobertura de testes (Style Dictionary, Tailwind CSS, Storybook)."
         },
         {
-          "en": "Architected the design system shared between Credicarro and Parcele Mais (React, Style Dictionary, Tailwind, Storybook), eliminating inconsistencies that affected 45% of components and achieving 100% visual standardization across products.",
-          "pt": "Arquitetei o design system compartilhado entre Credicarro e Parcele Mais (React, Style Dictionary, Tailwind, Storybook), eliminando inconsistências que afetavam 45% dos componentes e alcançando 100% de padronização visual entre produtos."
+          "en": "Built from scratch the WhatsApp proposal flow now used by 100% of customers, with SMS/WhatsApp code verification, a Next.js BFF, HMAC-signed API requests and real-time updates via WebSockets.",
+          "pt": "Construí do zero o fluxo de proposta pelo WhatsApp, hoje usado por 100% dos clientes, com verificação por código via SMS/WhatsApp, BFF em Next.js, requisições assinadas com HMAC e atualização em tempo real via WebSockets."
         },
         {
-          "en": "Implemented E2E (Playwright) and unit tests (Vitest + React Testing Library) in CI, raising test coverage from 0% to 25% (targeting 70%), increasing the reliability of the deployment pipeline.",
-          "pt": "Implementei testes E2E (Playwright) e unitários (Vitest + React Testing Library) em CI, elevando a cobertura de testes de 0% para 25% (meta de 70%), aumentando a segurança do pipeline de deploy."
+          "en": "Raised test coverage from 0% to ~81% across 5 production apps, adding ~5,900 unit tests and 128 E2E scenarios running in CI (Vitest, React Testing Library, Playwright).",
+          "pt": "Elevei a cobertura de testes de 0% para ~81% em 5 apps em produção, com ~5.900 testes unitários e 128 cenários E2E rodando no CI (Vitest, React Testing Library, Playwright)."
+        },
+        {
+          "en": "Modernized the platform: migrated 3 apps from NextAuth to Auth0, upgraded to Next.js 16, added feature flags (OpenFeature + Datadog), cut PR CI time by 28% and moved error detection from customer reports to root cause via Datadog RUM and Logs.",
+          "pt": "Modernizei a plataforma: migrei 3 apps de NextAuth para Auth0, atualizei para Next.js 16, implantei feature flags (OpenFeature + Datadog), deixei o CI de PR 28% mais rápido e passei a achar a causa dos erros de produção com Datadog RUM e Logs, em vez de esperar o cliente reclamar."
         }
       ]
     },
@@ -62,23 +71,23 @@
         "end": "2024-03"
       },
       "title": {
-        "en": "Front-end Developer",
-        "pt": "Desenvolvedora Front-end"
+        "en": "Frontend Engineer",
+        "pt": "Frontend Engineer"
       },
       "stack": ["angular", "react", "typescript"],
       "technologies": ["Angular", "React", "TypeScript", "Vite", "Styled Components", "Syncfusion"],
       "bullets": [
         {
-          "en": "Resumed development of Suite Fiscal (Angular, TypeScript), a product with stalled progress, resolving long-standing issues and improving the visualization of SQL-driven query modules.",
-          "pt": "Retomei o desenvolvimento do Suite Fiscal (Angular, TypeScript), um produto com progresso estagnado, resolvendo problemas persistentes de longa data e melhorando a visualização de módulos de consulta SQL."
+          "en": "Revived Suite Fiscal, a stalled fiscal SaaS used by hundreds of companies, resolving 10–20 long-standing issues and improving the SQL query modules' visualization (Angular, TypeScript).",
+          "pt": "Retomei o Suite Fiscal, SaaS fiscal estagnado usado por centenas de empresas, resolvendo de 10 a 20 problemas antigos e melhorando a visualização dos módulos de consulta SQL (Angular, TypeScript)."
         },
         {
-          "en": "Fixed forms and registration modules that were causing slow load times and incorrect data submission, across Suite Auditor (React) and Suite Fiscal (Angular).",
-          "pt": "Corrigi formulários e módulos de cadastro que apresentavam lentidão e envio de dados incorretos ao sistema, no Suite Auditor (React) e Suite Fiscal (Angular)."
+          "en": "Eliminated multi-second freezes and incorrect data submissions in registration forms across Suite Auditor and Suite Fiscal, making submission instant (React, Angular).",
+          "pt": "Eliminei travamentos de vários segundos e o envio de dados incorretos nos formulários de cadastro do Suite Auditor e do Suite Fiscal, e o envio passou a ser instantâneo (React, Angular)."
         },
         {
-          "en": "Collaborated with the back-end team on building new modules, integrating new API endpoints with React Query and TypeScript.",
-          "pt": "Atuei em conjunto com a equipe de back-end na criação de novos módulos, integrando novos endpoints de API com React Query e TypeScript."
+          "en": "Delivered 5+ new modules with the backend team, integrating new API endpoints with typed data fetching (React Query, TypeScript, Vite).",
+          "pt": "Entreguei mais de 5 módulos novos junto com o time de backend, integrando novos endpoints de API com data fetching tipado (React Query, TypeScript, Vite)."
         }
       ]
     },
@@ -95,23 +104,36 @@
         "end": "2023-08"
       },
       "title": {
-        "en": "Front-end Freelance",
-        "pt": "Front-end Freelance"
+        "en": "Frontend Engineer · Freelance",
+        "pt": "Frontend Engineer · Freelance"
       },
       "stack": ["react", "next", "typescript"],
-      "technologies": ["React", "Next.js", "TypeScript", "Next Commerce", "Spree"],
+      "technologies": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Next Commerce",
+        "Spree",
+        "Formik",
+        "Material UI",
+        "Google Maps API"
+      ],
       "bullets": [
         {
-          "en": "Developed Yoobe Plataforma and Yoobe Commerce using React, Next.js (Next Commerce + Spree provider), TypeScript/JavaScript, and Formik/Material UI for forms and components.",
-          "pt": "Desenvolvi o Yoobe Plataforma e Yoobe Commerce com React, Next.js (Next Commerce + provider Spree), TypeScript/JavaScript e Formik/Material UI para formulários e componentes."
+          "en": "Built features for Yoobe Plataforma and Yoobe Commerce, B2B merchandise platforms serving hundreds of business clients (React, Next.js, Next Commerce + Spree, TypeScript).",
+          "pt": "Construí features do Yoobe Plataforma e do Yoobe Commerce, plataformas B2B de brindes que atendem centenas de empresas (React, Next.js, Next Commerce + Spree, TypeScript)."
         },
         {
-          "en": "Refactored 60% of Yoobe Plataforma, improving performance and making it easier to add new features.",
-          "pt": "Refatorei 60% do Yoobe Plataforma, melhorando performance e facilitando a adição de novas features."
+          "en": "Rebuilt the profile, address and checkout flows: Google Maps address autocomplete, login-gated cart and secure session cleanup on logout (Formik, Google Maps API).",
+          "pt": "Refiz os fluxos de perfil, endereço e checkout: autocomplete de endereço com Google Maps, login obrigatório antes do carrinho e limpeza segura de sessão no logout (Formik, API do Google Maps)."
         },
         {
-          "en": "Implemented accessibility improvements, enabling clients with visual impairments to use the platform.",
-          "pt": "Implementei melhorias de acessibilidade, viabilizando o uso da plataforma por clientes com deficiência visual."
+          "en": "Implemented accessibility and translation improvements across 37 page and component files, enabling visually impaired customers to use the platform (semantic HTML, ARIA, i18n).",
+          "pt": "Implementei melhorias de acessibilidade e tradução em 37 arquivos de páginas e componentes, permitindo o uso da plataforma por clientes com deficiência visual (HTML semântico, ARIA, i18n)."
+        },
+        {
+          "en": "Shipped product-variant (SKU) support and step validation for the product customization canvas.",
+          "pt": "Entreguei suporte a variantes de produto (SKU) e validação de etapas no canvas de personalização de produtos."
         }
       ]
     },
@@ -128,8 +150,8 @@
         "end": "2023-07"
       },
       "title": {
-        "en": "Front-end Developer",
-        "pt": "Desenvolvedora Front-end"
+        "en": "Frontend Engineer",
+        "pt": "Frontend Engineer"
       },
       "stack": ["react", "next", "typescript", "testing"],
       "technologies": [
@@ -143,20 +165,20 @@
       ],
       "bullets": [
         {
-          "en": "Developed interfaces for Geru, a personal loan product, using React, Next.js, TypeScript, Chakra UI, and Formik, within a modular and scalable microfrontend architecture.",
-          "pt": "Desenvolvi interfaces para o produto de empréstimo pessoal Geru com React, Next.js, TypeScript, Chakra UI e Formik, em arquitetura microfrontend modular e escalável."
+          "en": "Built interfaces for the Geru and Rebel personal-loan products, serving 500K+ customers, in a modular microfrontend architecture (React, Next.js, TypeScript, Chakra UI, Formik).",
+          "pt": "Construí interfaces dos produtos de empréstimo pessoal Geru e Rebel, com mais de 500 mil clientes, em arquitetura de microfrontends (React, Next.js, TypeScript, Chakra UI, Formik)."
         },
         {
-          "en": "Optimized site performance, accessibility, and SEO, reaching 90 points on Lighthouse.",
-          "pt": "Otimizei performance, acessibilidade e SEO do site, atingindo 90 pontos no Lighthouse."
+          "en": "Raised the site's Lighthouse score from under 50 to 90 by optimizing performance, accessibility and SEO.",
+          "pt": "Levei a nota do Lighthouse de menos de 50 para 90, otimizando performance, acessibilidade e SEO."
         },
         {
-          "en": "Implemented unit tests with Jest and React Testing Library, raising test coverage to 70%.",
-          "pt": "Implementei testes unitários com Jest e React Testing Library, elevando a cobertura de testes para 70%."
+          "en": "Raised unit test coverage from near 0% to 70% (Jest, React Testing Library).",
+          "pt": "Elevei a cobertura de testes unitários de quase 0% para 70% (Jest, React Testing Library)."
         },
         {
-          "en": "Documented reusable components in Storybook and integrated feature flag control via GitLab.",
-          "pt": "Documentei componentes reutilizáveis no Storybook e integrei controle de funcionalidades via feature flags do GitLab."
+          "en": "Documented 10–20 reusable components in Storybook and shipped features behind GitLab feature flags for safer releases.",
+          "pt": "Documentei de 10 a 20 componentes reutilizáveis no Storybook e entreguei features com feature flags do GitLab, para releases mais seguros."
         }
       ]
     },
@@ -173,8 +195,8 @@
         "end": "2022-08"
       },
       "title": {
-        "en": "Full-stack Developer",
-        "pt": "Desenvolvedora Full-stack"
+        "en": "Fullstack Engineer",
+        "pt": "Fullstack Engineer"
       },
       "stack": ["react", "native", "rails"],
       "technologies": [
@@ -189,16 +211,20 @@
       ],
       "bullets": [
         {
-          "en": "Contributed to phasing out a legacy system with a high incidence of bugs, migrating functionality to 100% adoption of the new platform (React.js) and eliminating inconsistencies inherited from the old codebase.",
-          "pt": "Contribuí para a descontinuação de um sistema legado com alta incidência de bugs, migrando funcionalidades para 100% de uso da nova plataforma (React.js) e eliminando inconsistências herdadas do código antigo."
+          "en": "Migrated 5–15 features off a bug-prone legacy system, driving adoption of the new platform to 100% of users (React, Ruby on Rails).",
+          "pt": "Migrei de 5 a 15 funcionalidades de um sistema legado com muitos bugs, levando a adoção da nova plataforma a 100% dos usuários (React, Ruby on Rails)."
         },
         {
-          "en": "Diagnosed and fixed a critical connectivity bug between the React Native app and MongoDB, restoring app stability in production.",
-          "pt": "Diagnostiquei e corrigi um bug crítico de conexão entre o app React Native e o MongoDB, restaurando a estabilidade do aplicativo em produção."
+          "en": "Diagnosed and fixed a critical sync failure between the mobile app and its database, restoring data sync for thousands of users (React Native, MongoDB Realm).",
+          "pt": "Diagnostiquei e corrigi uma falha crítica de sincronização entre o app mobile e o banco de dados, restaurando a sincronização para milhares de usuários (React Native, MongoDB Realm)."
         },
         {
-          "en": "Developed full-stack features with Ruby on Rails, React.js, and React Native, using Redux, MongoDB Realm, MySQL, AWS, Azure, and Docker.",
-          "pt": "Desenvolvi features full-stack com Ruby on Rails, React.js e React Native, utilizando Redux, MongoDB Realm, MySQL, AWS, Azure e Docker."
+          "en": "Shipped fullstack features across web, mobile and API (Ruby on Rails, React, React Native, Redux, MySQL, Docker on AWS and Azure).",
+          "pt": "Entreguei features fullstack em web, mobile e API (Ruby on Rails, React, React Native, Redux, MySQL, Docker na AWS e na Azure)."
+        },
+        {
+          "en": "Wrote automated tests and ran performance studies to guide product improvements (RSpec, Jest).",
+          "pt": "Escrevi testes automatizados e conduzi estudos de performance para orientar melhorias no produto (RSpec, Jest)."
         }
       ]
     },
@@ -215,19 +241,19 @@
         "end": "2022-01"
       },
       "title": {
-        "en": "Full-stack Developer",
-        "pt": "Desenvolvedora Full-stack"
+        "en": "Fullstack Engineer",
+        "pt": "Fullstack Engineer"
       },
       "stack": ["dotnet", "ds"],
-      "technologies": [".NET", "ASP.NET", "C#", "JavaScript", "jQuery", "Sass"],
+      "technologies": [".NET", "ASP.NET", "C#", "JavaScript", "jQuery", "Sass", "MySQL"],
       "bullets": [
         {
-          "en": "Built full-stack modules (.NET + ASP.NET on the back-end, JavaScript/jQuery on the front-end) for the new Seven Suite, including reporting, ticket management, time tracking, and statements, from the database through to the final UI.",
-          "pt": "Desenvolvi módulos full-stack (.NET + ASP.NET no back-end, JavaScript/jQuery no front-end) para o novo Seven Suite, incluindo relatórios, abertura de chamados, controle de horas e extratos, do banco de dados à interface final."
+          "en": "Built 4+ fullstack modules end to end (reports, support tickets, time tracking and statements) for the new Seven Suite, used by hundreds of users (C#, .NET, ASP.NET, JavaScript, MySQL).",
+          "pt": "Construí de ponta a ponta mais de 4 módulos fullstack (relatórios, chamados, controle de horas e extratos) para o novo Seven Suite, usado por centenas de usuários (C#, .NET, ASP.NET, JavaScript, MySQL)."
         },
         {
-          "en": "Applied a design system with SCSS to standardize the project’s visual identity, increasing consistency across modules built from scratch.",
-          "pt": "Apliquei um design system com SCSS para padronizar a identidade visual do projeto, aumentando a consistência entre os módulos criados do zero."
+          "en": "Applied a shared SCSS design system across all modules built from scratch, standardizing the product's visual identity.",
+          "pt": "Apliquei um design system compartilhado em SCSS em todos os módulos criados do zero, padronizando a identidade visual do produto."
         }
       ]
     },
@@ -244,15 +270,19 @@
         "end": "2021-05"
       },
       "title": {
-        "en": "Full-stack Intern",
-        "pt": "Estágio Full-stack"
+        "en": "Fullstack Engineer Intern",
+        "pt": "Fullstack Engineer Intern"
       },
       "stack": ["rails", "testing"],
       "technologies": ["Ruby on Rails", "JavaScript", "jQuery", "RSpec"],
       "bullets": [
         {
-          "en": "Developed back-end functionality with Ruby on Rails for the Fleeg product, with automated testing in RSpec, plus occasional front-end support with HTML, CSS, and jQuery.",
-          "pt": "Desenvolvi funcionalidades back-end com Ruby on Rails para o produto Fleeg, com testes automatizados em RSpec, além de suporte pontual em telas com HTML, CSS e jQuery."
+          "en": "Built 10+ backend features and new pages for the Fleeg product, covered by automated tests (Ruby on Rails, RSpec).",
+          "pt": "Construí mais de 10 funcionalidades de backend e novas páginas para o produto Fleeg, cobertas por testes automatizados (Ruby on Rails, RSpec)."
+        },
+        {
+          "en": "Implemented UI fixes and screen updates (HTML, CSS, jQuery).",
+          "pt": "Implementei correções de UI e atualizações de telas (HTML, CSS, jQuery)."
         }
       ]
     }
