@@ -9,15 +9,15 @@
         "en": "academic",
         "pt": "acadêmico"
       },
-      "featured": true,
+      "featured": false,
       "stack": ["react", "next", "typescript", "trpc", "tailwind"],
       "technologies": ["Next.js", "TypeScript", "tRPC", "Prisma", "Supabase", "Tailwind"],
       "image": "/assets/brevly.png",
       "link": "https://github.com/gabiliz/brevly",
       "deploy": null,
       "description": {
-        "en": "URL shortener with a metrics dashboard. Optimistic cache so click counters never make the table flicker.",
-        "pt": "Encurtador de URL com painel de métricas. Cache otimista para os contadores não fazerem a tabela piscar."
+        "en": "URL shortener with a metrics dashboard. A typed end-to-end API (tRPC) and an optimistic cache, so click counters update without the table flickering.",
+        "pt": "Encurtador de URL com painel de métricas. API tipada ponta a ponta (tRPC) e cache otimista, para os contadores de clique atualizarem sem a tabela piscar."
       },
       "caseStudyDraft": {
         "meta": {
@@ -188,8 +188,8 @@
       "image": "/assets/doebem-screenshot.png",
       "link": "https://www.doebem.org.br/",
       "description": {
-        "en": "Volunteer front-end for a Brazilian donation NGO. Responsiveness and multimedia components, live with real traffic.",
-        "pt": "Front-end voluntário para uma ONG brasileira de doações. Responsividade e componentes multimídia, no ar com tráfego real."
+        "en": "Volunteer frontend for a Brazilian donation nonprofit, in a team of volunteer developers and designers: multimedia components and responsive layouts, live with real traffic.",
+        "pt": "Front-end voluntário para uma ONG brasileira de doações, num time de devs e designers voluntários: componentes multimídia e layouts responsivos, no ar com tráfego real."
       }
     },
     {
@@ -206,8 +206,8 @@
       "image": "/assets/pageturner-screenshot.png",
       "link": "https://github.com/gabiliz/pageturner",
       "description": {
-        "en": "Reading organizer: shelves, progress and history, with a typed end-to-end API.",
-        "pt": "Organizador de leituras: estantes, progresso e histórico, com API tipada ponta a ponta."
+        "en": "Reading organizer with shelves, progress and history, backed by a typed end-to-end API (tRPC + Prisma).",
+        "pt": "Organizador de leituras com estantes, progresso e histórico, sobre uma API tipada ponta a ponta (tRPC + Prisma)."
       }
     },
     {
@@ -225,8 +225,27 @@
       "link": "https://github.com/gabiliz/financy",
       "deploy": null,
       "description": {
-        "en": "Personal finance manager: income, expenses and categories in a dashboard, with a GraphQL API and JWT auth.",
-        "pt": "Gerenciador de finanças pessoais: receitas, despesas e categorias num dashboard, com API GraphQL e autenticação JWT."
+        "en": "Personal finance manager: income, expenses and categories in one dashboard, with a GraphQL API, Prisma and JWT auth.",
+        "pt": "Gerenciador de finanças pessoais: receitas, despesas e categorias num dashboard, com API GraphQL, Prisma e autenticação JWT."
+      }
+    },
+    {
+      "id": "telegram-promo-bot",
+      "name": "Telegram Promo Bot",
+      "year": "2026",
+      "tag": {
+        "en": "personal",
+        "pt": "pessoal"
+      },
+      "featured": true,
+      "stack": ["python", "testing"],
+      "technologies": ["Python", "asyncio", "Telethon", "SQLite", "pytest", "GitHub Actions"],
+      "image": "/assets/telegram-promo-bot.png",
+      "link": "https://github.com/gabiliz/telegram-promo-bot",
+      "deploy": null,
+      "description": {
+        "en": "Bot that watches Telegram deal groups 24/7 and only pings me when a keyword and max price match: price and coupon extraction, dedup, quiet hours and stats, with 40 pytest tests and auto-deploy to a cloud VM via GitHub Actions.",
+        "pt": "Bot que monitora grupos de promoção do Telegram 24/7 e só me avisa quando keyword e preço máximo batem: extração de preço e cupom, dedup, horário silencioso e estatísticas, com 40 testes em pytest e deploy automático numa VM via GitHub Actions."
       }
     }
   ],
@@ -254,6 +273,10 @@
     {
       "key": "node",
       "label": "Node"
+    },
+    {
+      "key": "python",
+      "label": "Python"
     },
     {
       "key": "rails",
