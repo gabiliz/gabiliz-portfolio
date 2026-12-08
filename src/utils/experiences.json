@@ -75,19 +75,23 @@
         "pt": "Frontend Engineer"
       },
       "stack": ["angular", "react", "typescript"],
-      "technologies": ["Angular", "React", "TypeScript", "Vite", "Styled Components", "Syncfusion"],
+      "technologies": ["Angular", "React", "TypeScript", "Azure DevOps"],
       "bullets": [
         {
-          "en": "Revived Suite Fiscal, a stalled fiscal SaaS used by hundreds of companies, resolving 10–20 long-standing issues and improving the SQL query modules' visualization (Angular, TypeScript).",
-          "pt": "Retomei o Suite Fiscal, SaaS fiscal estagnado usado por centenas de empresas, resolvendo de 10 a 20 problemas antigos e melhorando a visualização dos módulos de consulta SQL (Angular, TypeScript)."
+          "en": "Became the main frontend contributor to Suite Fiscal, a stalled fiscal SaaS used by hundreds of companies, within my first 2 months (Angular, TypeScript).",
+          "pt": "Em 2 meses, me tornei a principal responsável pelo front do Suite Fiscal, SaaS fiscal estagnado usado por centenas de empresas (Angular, TypeScript)."
+        },
+        {
+          "en": "Built the fiscal rules engine UI: rule registration (criticality, document type, validity) with an expression editor for grouped AND/OR conditions, plus a new reusable Rule Conditions module.",
+          "pt": "Construí a interface do motor de regras fiscais: cadastro de regras (criticidade, tipo de documento, vigência) com editor de expressões E/OU agrupadas, mais um módulo novo de condições reutilizáveis."
+        },
+        {
+          "en": "Built the ERP integration query configuration screen with full CRUD, letting clients map their ERP tables and fields into the platform.",
+          "pt": "Construí a tela de configuração de consultas de integração com o ERP, com CRUD completo, para o cliente mapear tabelas e campos do ERP dele na plataforma."
         },
         {
           "en": "Eliminated multi-second freezes and incorrect data submissions in registration forms across Suite Auditor and Suite Fiscal, making submission instant (React, Angular).",
           "pt": "Eliminei travamentos de vários segundos e o envio de dados incorretos nos formulários de cadastro do Suite Auditor e do Suite Fiscal, e o envio passou a ser instantâneo (React, Angular)."
-        },
-        {
-          "en": "Delivered 5+ new modules with the backend team, integrating new API endpoints with typed data fetching (React Query, TypeScript, Vite).",
-          "pt": "Entreguei mais de 5 módulos novos junto com o time de backend, integrando novos endpoints de API com data fetching tipado (React Query, TypeScript, Vite)."
         }
       ]
     },
@@ -100,8 +104,8 @@
         "pt": "2023"
       },
       "range": {
-        "start": "2023-05",
-        "end": "2023-08"
+        "start": "2023-07",
+        "end": "2023-09"
       },
       "title": {
         "en": "Frontend Engineer · Freelance",
@@ -120,20 +124,20 @@
       ],
       "bullets": [
         {
-          "en": "Built features for Yoobe Plataforma and Yoobe Commerce, B2B merchandise platforms serving hundreds of business clients (React, Next.js, Next Commerce + Spree, TypeScript).",
-          "pt": "Construí features do Yoobe Plataforma e do Yoobe Commerce, plataformas B2B de brindes que atendem centenas de empresas (React, Next.js, Next Commerce + Spree, TypeScript)."
+          "en": "Owned most of the storefront work in 6 weeks on Yoobe Commerce, a B2B branded-merchandise e-commerce serving hundreds of business clients (React, Next.js, TypeScript, Spree).",
+          "pt": "Fiz a maior parte da loja em 6 semanas no Yoobe Commerce, e-commerce B2B de brindes personalizados que atende centenas de empresas (React, Next.js, TypeScript, Spree)."
         },
         {
-          "en": "Rebuilt the profile, address and checkout flows: Google Maps address autocomplete, login-gated cart and secure session cleanup on logout (Formik, Google Maps API).",
-          "pt": "Refiz os fluxos de perfil, endereço e checkout: autocomplete de endereço com Google Maps, login obrigatório antes do carrinho e limpeza segura de sessão no logout (Formik, API do Google Maps)."
+          "en": "Built the new profile area (tabs, preferences, onboarding with age validation) and an address book with Google Maps autocomplete (Formik, Google Maps API).",
+          "pt": "Construí a nova área de perfil (abas, preferências, onboarding com validação de idade) e a lista de endereços com autocomplete do Google Maps (Formik, API do Google Maps)."
         },
         {
-          "en": "Implemented accessibility and translation improvements across 37 page and component files, enabling visually impaired customers to use the platform (semantic HTML, ARIA, i18n).",
-          "pt": "Implementei melhorias de acessibilidade e tradução em 37 arquivos de páginas e componentes, permitindo o uso da plataforma por clientes com deficiência visual (HTML semântico, ARIA, i18n)."
+          "en": "Added international-address support to checkout and replaced hard-coded copy with i18n translations across 37 page and component files, with accessibility improvements that let visually impaired customers use the platform.",
+          "pt": "Adicionei endereço internacional no checkout e troquei textos fixos por traduções (i18n) em 37 arquivos de páginas e componentes, com melhorias de acessibilidade que permitem o uso por clientes com deficiência visual."
         },
         {
-          "en": "Shipped product-variant (SKU) support and step validation for the product customization canvas.",
-          "pt": "Entreguei suporte a variantes de produto (SKU) e validação de etapas no canvas de personalização de produtos."
+          "en": "Hardened session and product customization: login-gated cart, token and cache cleanup on logout, per-variant SKUs and last-step validation in the customization canvas.",
+          "pt": "Reforcei sessão e personalização de produto: login obrigatório antes do carrinho, limpeza de token e cache no logout, SKU por variante e validação da última etapa no canvas de personalização."
         }
       ]
     },
