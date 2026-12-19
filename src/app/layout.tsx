@@ -21,6 +21,15 @@ const dmMono = DM_Mono({
 })
 
 export const metadata: Metadata = {
+  // absolute base for the opengraph-image / twitter-image URLs Next generates
+  metadataBase: new URL('https://gabiliz.dev'),
+  openGraph: {
+    type: 'website',
+    siteName: 'Gabriela Liz',
+  },
+  twitter: {
+    card: 'summary_large_image',
+  },
   title: {
     default: 'Gabriela Liz',
     template: '%s · Gabriela Liz',
