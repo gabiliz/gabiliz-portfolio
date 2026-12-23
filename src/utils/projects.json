@@ -2,6 +2,344 @@
   "_note": "Para republicar o case do brev.ly: renomeie \"caseStudyDraft\" de volta para \"caseStudy\", devolva \"case\" ao stack dele, recoloque o filtro {\"key\":\"case\",\"label\":\"Case study\"} e volte a tag para \"case study\".",
   "projects": [
     {
+      "id": "forge-ui",
+      "name": "Forge UI",
+      "year": "2026",
+      "tag": {
+        "en": "live · open source",
+        "pt": "no ar · open source"
+      },
+      "featured": true,
+      "stack": ["react", "next", "typescript", "node", "postgres", "testing", "ds"],
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Design tokens",
+        "Next.js",
+        "Fastify",
+        "Prisma",
+        "Postgres",
+        "Playwright"
+      ],
+      "image": "/assets/forge-ui.png",
+      "link": "https://github.com/gabiliz/forge-ui",
+      "deploy": "https://forge.gabiliz.dev",
+      "links": [
+        {
+          "label": "Token Studio",
+          "href": "https://studio.gabiliz.dev"
+        },
+        {
+          "label": "npm",
+          "href": "https://www.npmjs.com/package/@gabiliz/forge-react"
+        }
+      ],
+      "description": {
+        "en": "Accessible React design system on npm: 19 components and three themes, plus a web studio that edits the design tokens, blocks bad contrast and releases through a pull request.",
+        "pt": "Design system acessível em React, publicado no npm: 19 componentes e três temas, mais um studio web que edita os design tokens, bloqueia contraste ruim e publica por pull request."
+      },
+      "caseStudy": {
+        "meta": {
+          "context": {
+            "en": "Personal project · open source · 2026",
+            "pt": "Projeto pessoal · open source · 2026"
+          },
+          "role": {
+            "en": "Design + front-end + back-end (solo)",
+            "pt": "Design + front-end + back-end (solo)"
+          },
+          "timeline": {
+            "en": "December 2026",
+            "pt": "Dezembro de 2026"
+          }
+        },
+        "thesis": {
+          "en": "A React design system where accessibility is checked by CI, and where changing a color goes from the browser to npm without anyone editing JSON by hand.",
+          "pt": "Um design system em React onde a acessibilidade é conferida pela CI, e onde mudar uma cor vai do navegador até o npm sem ninguém editar JSON na mão."
+        },
+        "figure": {
+          "src": "/assets/forge-ui-docs.png",
+          "width": 2880,
+          "height": 1800,
+          "caption": {
+            "en": "the documentation, built with the published components",
+            "pt": "a documentação, feita com os componentes publicados"
+          },
+          "alt": {
+            "en": "Forge UI documentation home in the dark theme, with a booking form and a calendar",
+            "pt": "Página inicial da documentação do Forge UI no tema escuro, com um formulário e um calendário"
+          }
+        },
+        "problem": [
+          {
+            "en": "A component can look finished and still fail for someone using a keyboard, a screen reader or a high-contrast theme. Those failures are easy to miss in review, so I wanted them to break the build.",
+            "pt": "Um componente pode parecer pronto e ainda falhar para quem usa teclado, leitor de tela ou alto contraste. Essas falhas passam fácil numa revisão, então eu quis que elas quebrassem o build."
+          },
+          {
+            "en": "Tokens have a second problem: they live in JSON files in a repository. Changing the brand color means finding the right values, checking the contrast in every theme and opening a pull request. Token Studio does that in the browser.",
+            "pt": "Os tokens têm outro problema: eles vivem em arquivos JSON num repositório. Mudar a cor da marca exige achar os valores certos, conferir o contraste em cada tema e abrir um pull request. O Token Studio faz isso no navegador."
+          }
+        ],
+        "constraints": [
+          {
+            "en": "WCAG AA for text in light and dark, AAA in high contrast.",
+            "pt": "WCAG AA para texto no claro e no escuro, AAA no alto contraste."
+          },
+          {
+            "en": "Every dependency ships to whoever installs the package, so each one has to be worth its size.",
+            "pt": "Toda dependência vai junto para quem instala o pacote, então cada uma precisa valer o que pesa."
+          },
+          {
+            "en": "It has to work with server rendering, without flashing the wrong theme or breaking hydration.",
+            "pt": "Precisa funcionar com renderização no servidor, sem piscar o tema errado nem quebrar a hidratação."
+          },
+          {
+            "en": "The Studio can write to the repository, so the API can't trust what the browser sends.",
+            "pt": "O Studio pode escrever no repositório, então a API não pode confiar no que o navegador manda."
+          }
+        ],
+        "gallery": [
+          {
+            "src": "/assets/forge-ui-studio.png",
+            "width": 2880,
+            "height": 1800,
+            "caption": {
+              "en": "Token Studio: one color generates the palette, and the real components update as you type",
+              "pt": "Token Studio: uma cor gera a paleta, e os componentes reais atualizam enquanto você digita"
+            },
+            "alt": {
+              "en": "Token Studio with a gold brand color, a component preview and the message that all 42 contrast pairs pass",
+              "pt": "Token Studio com uma cor de marca dourada, a prévia dos componentes e o aviso de que os 42 pares de contraste passam"
+            }
+          },
+          {
+            "src": "/assets/forge-ui-contrast.png",
+            "width": 2880,
+            "height": 1800,
+            "caption": {
+              "en": "a color that fails WCAG blocks saving, here and in the API",
+              "pt": "uma cor que não passa na WCAG bloqueia o salvamento, aqui e na API"
+            },
+            "alt": {
+              "en": "Token Studio showing that 2 of 42 contrast pairs fail",
+              "pt": "Token Studio mostrando que 2 dos 42 pares de contraste falham"
+            }
+          },
+          {
+            "src": "/assets/forge-ui-diff.png",
+            "width": 2880,
+            "height": 1800,
+            "caption": {
+              "en": "every save is a version, and any two can be compared before a release",
+              "pt": "cada salvamento é uma versão, e dá para comparar duas antes de publicar"
+            },
+            "alt": {
+              "en": "Comparison of two token versions, with each color before and after",
+              "pt": "Comparação de duas versões dos tokens, com cada cor antes e depois"
+            }
+          },
+          {
+            "src": "/assets/forge-ui-combobox.png",
+            "width": 1760,
+            "height": 1100,
+            "caption": {
+              "en": "a Combobox with 10,000 options, and only 15 of them in the DOM",
+              "pt": "um Combobox com 10.000 opções, e só 15 delas no DOM"
+            },
+            "alt": {
+              "en": "Combobox documentation page with a long list of part numbers open",
+              "pt": "Página do Combobox na documentação, com uma lista longa de códigos aberta"
+            }
+          },
+          {
+            "src": "/assets/forge-ui-themes.png",
+            "width": 1920,
+            "height": 1080,
+            "caption": {
+              "en": "the same DatePicker in the three themes",
+              "pt": "o mesmo DatePicker nos três temas"
+            },
+            "alt": {
+              "en": "DatePicker with the calendar open in the light, dark and high-contrast themes",
+              "pt": "DatePicker com o calendário aberto nos temas claro, escuro e de alto contraste"
+            }
+          }
+        ],
+        "decisions": [
+          {
+            "title": {
+              "en": "Themes are only CSS",
+              "pt": "Tema é só CSS"
+            },
+            "body": {
+              "en": "Each theme is a block of CSS variables, so switching changes one attribute and React doesn't re-render the components. A small script in the head applies the saved theme before the first paint.",
+              "pt": "Cada tema é um bloco de variáveis CSS, então trocar muda um atributo e o React não renderiza os componentes de novo. Um script pequeno no head aplica o tema salvo antes da primeira pintura."
+            }
+          },
+          {
+            "title": {
+              "en": "My own list, someone else's popups",
+              "pt": "Lista minha, popup de terceiros"
+            },
+            "body": {
+              "en": "I wrote the virtualized list because fixed-height rows are a small problem. Positioning popups is not, so I kept Floating UI. It costs 7.4 kB, most of what a Combobox weighs.",
+              "pt": "Escrevi a lista virtualizada porque linhas de altura fixa são um problema pequeno. Posicionar popup não é, então fiquei com o Floating UI. Ele custa 7,4 kB, a maior parte do peso de um Combobox."
+            }
+          },
+          {
+            "title": {
+              "en": "One set of rules",
+              "pt": "Um lugar só para as regras"
+            },
+            "body": {
+              "en": "The Studio, the API and CI use the same package to validate tokens and contrast. What the Studio blocks is exactly what CI would fail.",
+              "pt": "O Studio, a API e a CI usam o mesmo pacote para validar tokens e contraste. O que o Studio bloqueia é exatamente o que a CI reprovaria."
+            }
+          },
+          {
+            "title": {
+              "en": "A GitHub App, not an OAuth App",
+              "pt": "GitHub App em vez de OAuth App"
+            },
+            "body": {
+              "en": "An OAuth App would ask for write access to every public repository you have. A GitHub App is installed on one, and the release pull request comes from your own account.",
+              "pt": "Um OAuth App pediria escrita em todos os seus repositórios públicos. Um GitHub App é instalado em um só, e o pull request da release sai da sua própria conta."
+            }
+          },
+          {
+            "title": {
+              "en": "A fake GitHub, no test login",
+              "pt": "GitHub falso, sem login de teste"
+            },
+            "body": {
+              "en": "Development and tests talk to a small server that imitates GitHub. The API has no login bypass that someone could leave on in production.",
+              "pt": "O desenvolvimento e os testes falam com um servidor pequeno que imita o GitHub. A API não tem um atalho de login que alguém possa esquecer ligado em produção."
+            }
+          },
+          {
+            "title": {
+              "en": "Every story is a test",
+              "pt": "Toda story é um teste"
+            },
+            "body": {
+              "en": "Playwright opens each Storybook story in the three themes, compares a snapshot and runs axe. A new story is covered without writing another test.",
+              "pt": "O Playwright abre cada story do Storybook nos três temas, compara um snapshot e roda o axe. Uma story nova já entra coberta, sem escrever outro teste."
+            }
+          }
+        ],
+        "flow": {
+          "title": {
+            "en": "from an edit to npm",
+            "pt": "da edição ao npm"
+          },
+          "steps": [
+            {
+              "label": {
+                "en": "edit a token",
+                "pt": "editar um token"
+              }
+            },
+            {
+              "label": {
+                "en": "contrast check",
+                "pt": "checar contraste"
+              },
+              "highlight": true
+            },
+            {
+              "label": {
+                "en": "save a version",
+                "pt": "salvar versão"
+              }
+            },
+            {
+              "label": "pull request"
+            },
+            {
+              "label": {
+                "en": "CI + review",
+                "pt": "CI + revisão"
+              }
+            },
+            {
+              "label": "npm"
+            },
+            {
+              "label": {
+                "en": "the API checks everything again",
+                "pt": "a API confere tudo de novo"
+              },
+              "dashed": true
+            }
+          ]
+        },
+        "outcome": [
+          {
+            "value": "19",
+            "placeholder": "[num]",
+            "label": {
+              "en": "components, in 3 themes",
+              "pt": "componentes, em 3 temas"
+            }
+          },
+          {
+            "value": "497",
+            "placeholder": "[num]",
+            "label": {
+              "en": "automated tests in CI",
+              "pt": "testes automatizados na CI"
+            }
+          },
+          {
+            "value": "258",
+            "placeholder": "[num]",
+            "label": {
+              "en": "visual snapshots, with 0 axe violations",
+              "pt": "snapshots visuais, com 0 violações no axe"
+            }
+          },
+          {
+            "value": "42",
+            "placeholder": "[num]",
+            "label": {
+              "en": "color pairs checked against WCAG",
+              "pt": "pares de cor conferidos pela WCAG"
+            }
+          },
+          {
+            "value": "24 kB",
+            "placeholder": "[num]",
+            "label": {
+              "en": "all components, gzipped, without React",
+              "pt": "todos os componentes, com gzip, sem o React"
+            }
+          },
+          {
+            "value": "100",
+            "placeholder": "[num]",
+            "label": {
+              "en": "Lighthouse accessibility, best practices and SEO",
+              "pt": "Lighthouse em acessibilidade, boas práticas e SEO"
+            }
+          }
+        ],
+        "retrospective": [
+          {
+            "en": "Measure a dependency before writing down what it costs. I estimated 3 kB for Floating UI, and it was 7.4.",
+            "pt": "Medir uma dependência antes de anotar quanto ela custa. Estimei 3 kB para o Floating UI, e eram 7,4."
+          },
+          {
+            "en": "Give the brand color its own palette from the start. The accent pointed to \"blue\", so changing it meant editing about 15 tokens by hand.",
+            "pt": "Dar uma paleta própria à cor da marca desde o início. O destaque apontava para \"blue\", e trocar exigia editar uns 15 tokens na mão."
+          },
+          {
+            "en": "Test with real screen readers, Safari and Firefox earlier. That is still missing, and axe doesn't replace it.",
+            "pt": "Testar antes com leitores de tela reais, Safari e Firefox. Isso ainda falta, e o axe não substitui."
+          }
+        ]
+      }
+    },
+    {
       "id": "brevly",
       "name": "brev.ly",
       "year": "2025",
@@ -37,6 +375,13 @@
         "thesis": {
           "en": "A URL shortener where the hard part isn't shortening links — it's the dashboard: click counts arriving constantly, without letting the interface stutter.",
           "pt": "Um encurtador de URL onde a parte difícil não é encurtar link — é o painel: contagem de cliques chegando o tempo todo, sem deixar a interface travar."
+        },
+        "figure": {
+          "src": "/assets/brevly.png",
+          "width": 1920,
+          "height": 1080,
+          "caption": { "en": "links and metrics dashboard", "pt": "painel de links e métricas" },
+          "alt": { "en": "brev.ly interface", "pt": "interface do brev.ly" }
         },
         "problem": [
           {
@@ -98,40 +443,43 @@
             }
           }
         ],
-        "redirectFlow": [
-          {
-            "label": "/abc123",
-            "highlight": false
-          },
-          {
-            "label": {
-              "en": "edge handler",
-              "pt": "edge handler"
+        "flow": {
+          "title": { "en": "redirect flow", "pt": "fluxo do redirect" },
+          "steps": [
+            {
+              "label": "/abc123",
+              "highlight": false
             },
-            "highlight": false
-          },
-          {
-            "label": {
-              "en": "lookup + 301",
-              "pt": "lookup + 301"
+            {
+              "label": {
+                "en": "edge handler",
+                "pt": "edge handler"
+              },
+              "highlight": false
             },
-            "highlight": true
-          },
-          {
-            "label": {
-              "en": "destination",
-              "pt": "destino"
+            {
+              "label": {
+                "en": "lookup + 301",
+                "pt": "lookup + 301"
+              },
+              "highlight": true
             },
-            "highlight": false
-          },
-          {
-            "label": {
-              "en": "click queued, written in batches",
-              "pt": "clique enfileirado, gravado em lote"
+            {
+              "label": {
+                "en": "destination",
+                "pt": "destino"
+              },
+              "highlight": false
             },
-            "dashed": true
-          }
-        ],
+            {
+              "label": {
+                "en": "click queued, written in batches",
+                "pt": "clique enfileirado, gravado em lote"
+              },
+              "dashed": true
+            }
+          ]
+        },
         "outcome": [
           {
             "value": null,
@@ -218,7 +566,7 @@
         "en": "academic",
         "pt": "acadêmico"
       },
-      "featured": true,
+      "featured": false,
       "stack": ["react", "typescript", "node", "graphql", "tailwind"],
       "technologies": ["React", "TypeScript", "Node.js", "GraphQL", "Prisma", "Tailwind"],
       "image": "/assets/financy.png",

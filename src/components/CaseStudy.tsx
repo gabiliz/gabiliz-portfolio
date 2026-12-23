@@ -12,13 +12,24 @@ import type { Localized } from '@/i18n/types'
 type FlowStep = { label: string | Localized; highlight?: boolean; dashed?: boolean }
 type Metric = { value: string | null; placeholder: string; label: Localized }
 
+type Figure = {
+  src: string
+  width: number
+  height: number
+  alt: Localized
+  caption: Localized
+}
+
 type CaseStudyData = {
   meta: { context: Localized; role: Localized; timeline: Localized }
   thesis: Localized
+  figure: Figure
+  /** more screens, shown after the problem; an odd last one spans both columns */
+  gallery?: Figure[]
   problem: Localized[]
   constraints: Localized[]
   decisions: { title: Localized; body: Localized }[]
-  redirectFlow: FlowStep[]
+  flow: { title: Localized; steps: FlowStep[] }
   outcome: Metric[]
   retrospective: Localized[]
 }
@@ -29,6 +40,7 @@ type Project = {
   image: string
   link: string
   deploy?: string | null
+  links?: { label: string; href: string }[]
   technologies: string[]
   caseStudy?: unknown
 }
@@ -38,6 +50,43 @@ const SectionLabel = ({ children }: { children: React.ReactNode }) => (
     {children}
   </div>
 )
+
+function FigureView({
+  figure,
+  number,
+  priority,
+  sizes = '100vw',
+}: {
+  figure: Figure
+  number: number
+  priority?: boolean
+  sizes?: string
+}) {
+  const { pick } = useLang()
+  const { tiltProps, tiltClassName } = useTilt()
+
+  return (
+    <figure className="m-0">
+      <div
+        {...tiltProps}
+        className={`overflow-hidden rounded-panel border border-bone/[.14] bg-surface transform-3d ${tiltClassName}`}
+      >
+        <Image
+          src={figure.src}
+          alt={pick(figure.alt)}
+          width={figure.width}
+          height={figure.height}
+          sizes={sizes}
+          preload={priority}
+          className="block h-auto w-full"
+        />
+      </div>
+      <figcaption className="mt-3 font-mono text-[11px] uppercase leading-normal tracking-widest text-bone/70">
+        fig. {String(number).padStart(2, '0')} — {pick(figure.caption)}
+      </figcaption>
+    </figure>
+  )
+}
 
 export default function CaseStudy({
   project,
@@ -124,27 +173,24 @@ export default function CaseStudy({
                   {t('caseStudy.deployMissing')}
                 </span>
               )}
+              {project.links?.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex min-h-[44px] items-center text-amber lg:min-h-0"
+                >
+                  {link.label} ↗
+                </a>
+              ))}
             </div>
           </div>
         </div>
       </section>
 
       <section className="relative px-5 pb-8 perspective-[1400px] lg:px-11 lg:pb-[46px]">
-        <div
-          {...tiltProps}
-          className={`overflow-hidden rounded-panel border border-bone/[.14] bg-surface transform-3d ${tiltClassName}`}
-        >
-          <Image
-            src={project.image}
-            alt={`${project.name} interface`}
-            width={1080}
-            height={620}
-            className="block h-auto w-full"
-          />
-        </div>
-        <div className="mt-3 font-mono text-[11px] uppercase leading-none tracking-widest text-bone/70">
-          {t('caseStudy.figure')}
-        </div>
+        <FigureView figure={data.figure} number={1} priority />
       </section>
 
       <section className="relative grid gap-px border-y border-line-subtle bg-line-subtle lg:grid-cols-2">
@@ -169,6 +215,20 @@ export default function CaseStudy({
         </div>
       </section>
 
+      {data.gallery && (
+        <section className="relative grid gap-x-5 gap-y-8 px-5 pt-8 perspective-[1400px] lg:grid-cols-2 lg:px-11 lg:pt-[46px]">
+          {data.gallery.map((figure, index) => (
+            <div key={figure.src} className="lg:last:odd:col-span-2">
+              <FigureView
+                figure={figure}
+                number={index + 2}
+                sizes="(min-width: 1024px) 50vw, 100vw"
+              />
+            </div>
+          ))}
+        </section>
+      )}
+
       <section className="relative px-5 py-8 lg:px-11 lg:py-[46px]">
         <SectionLabel>03 — {t('caseStudy.decisions')}</SectionLabel>
         <div className="grid gap-4 perspective-distant lg:grid-cols-3">
@@ -186,11 +246,11 @@ export default function CaseStudy({
 
         <div className="mt-[26px] rounded-card border border-line bg-surface-2 p-5 lg:p-[26px]">
           <div className="mb-[18px] font-mono text-[10.5px] uppercase leading-none tracking-[.12em] text-bone/70">
-            {t('caseStudy.redirectFlow')}
+            {pick(data.flow.title)}
           </div>
           <div className="flex flex-wrap items-center gap-3 font-mono text-[12.5px] font-medium leading-[1.4]">
-            {data.redirectFlow.map((step, index) => {
-              const previous = data.redirectFlow[index - 1]
+            {data.flow.steps.map((step, index) => {
+              const previous = data.flow.steps[index - 1]
               return (
                 <span key={index} className="flex items-center gap-3">
                   {index > 0 &&
